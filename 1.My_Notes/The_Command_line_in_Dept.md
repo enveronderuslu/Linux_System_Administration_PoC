@@ -1,3 +1,6 @@
+test satiri
+test satiri 2
+
 # Standard Streams
 shell is a  program that  interprets the commands
 $ .  # current directory
@@ -252,3 +255,4 @@ ls -ld /tmp
 Çıktıdaki sondaki t harfi, sticky bitin aktif olduğunu gösterir. Kullanıcı A, /tmp içinde bir dosya oluşturursa Kullanıcı B bu dosyayı silemez; yalnızca Kullanıcı A, root veya dizin sahibi silebilir. 
 
 getent passwd "$USER"
+test line
