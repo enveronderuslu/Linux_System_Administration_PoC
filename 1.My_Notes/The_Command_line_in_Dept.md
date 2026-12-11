@@ -250,3 +250,5 @@ ls -ld /tmp
 # drwxrwxrwt 15 root root ... /tmp
 
 Çıktıdaki sondaki t harfi, sticky bitin aktif olduğunu gösterir. Kullanıcı A, /tmp içinde bir dosya oluşturursa Kullanıcı B bu dosyayı silemez; yalnızca Kullanıcı A, root veya dizin sahibi silebilir. 
+
+getent passwd "$USER"
