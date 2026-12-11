@@ -14,7 +14,7 @@ $ cat > greeting.txt << EOF
 ## Chaining commands
 ; The shell runs each command in turn, regardless of whether the previous one succeeded:
 ```bash 
-$ ls;pwd;whoami
+ls;pwd;whoami
 ```
 && :
 
@@ -253,4 +253,6 @@ ls -ld /tmp
 Çıktıdaki sondaki t harfi, sticky bitin aktif olduğunu gösterir. Kullanıcı A, /tmp içinde bir dosya oluşturursa Kullanıcı B bu dosyayı silemez; yalnızca Kullanıcı A, root veya dizin sahibi silebilir. 
 
 getent passwd "$USER"
+getent group sudo # Get entries from administrative database.
+
 test line
