@@ -1,5 +1,5 @@
 
-# Standard Streams
+# Standard Streamsss
 shell is a  program that  interprets the commands
 $ .  # current directory
 $ .. # parent directory
