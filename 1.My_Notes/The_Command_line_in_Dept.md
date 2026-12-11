@@ -1,7 +1,3 @@
-test satiri
-test satiri 2
-test3
-test 4
 
 # Standard Streams
 shell is a  program that  interprets the commands
