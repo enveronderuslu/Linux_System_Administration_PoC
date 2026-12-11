@@ -180,7 +180,7 @@ $ echo 'this is $HOME'
 $ echo this is \$HOME
 > this is $HOME
 ```
-A process is a running instance of a software
+A process is a running instance of a programm. Aprogtamm is a collection instructions
 ```bash
 $ top # calistiktan sonra f tusuna bas ve space bar ile  sütun ekle/cikar
 $ ps -u sysadmin # the  processes of  sysadmin
@@ -211,3 +211,42 @@ $ tr 'a-z' 'A-Z' < /home/boss/Desktop/output.txt > /tmp/output.tmp && mv /tmp/ou
 
 PATH=$PATH:/path_that_will_be_appended
 ```
+$ cat  $(cat deneme.txt)
+
+
+$ ip route
+
+
+$ curl -i --max-time 5 example.com  # gets  Headers
+
+$ ip link show dev enp0s31f6
+
+§ ip route get 1.1.1.1 # nu adrese  hitmek icin hangi kapidan geciliyor
+
+$ getent hosts example.com 
+
+$ sftp username@ip
+sftp> get file_on_remote.txt
+sftp> put file_om_local.txt
+
+$ free -h
+$ df -h
+$ df -h ~ # "~" ayrintiya girmeden
+$ python3 -m http.server 18080
+
+suid = 4         set user id
+sgid = 2         set group id
+sticky bit = 1   
+
+z.B.
+4755 = SUID + 755
+1777 = Sticky bit + 755
+
+ls -l /usr/bin/passwd
+-rwsr-xr-x 1 root root 93640 Dec  4 15:47 
+sahibi root. fakat kullanici bu haliyle root gibi kendi pass - sadece kendi pass- degistirir. rwsr kisminda "s" var 
+
+ls -ld /tmp
+# drwxrwxrwt 15 root root ... /tmp
+
+Çıktıdaki sondaki t harfi, sticky bitin aktif olduğunu gösterir. Kullanıcı A, /tmp içinde bir dosya oluşturursa Kullanıcı B bu dosyayı silemez; yalnızca Kullanıcı A, root veya dizin sahibi silebilir.
