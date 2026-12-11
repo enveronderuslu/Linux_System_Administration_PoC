@@ -249,4 +249,4 @@ sahibi root. fakat kullanici bu haliyle root gibi kendi pass - sadece kendi pass
 ls -ld /tmp
 # drwxrwxrwt 15 root root ... /tmp
 
-Çıktıdaki sondaki t harfi, sticky bitin aktif olduğunu gösterir. Kullanıcı A, /tmp içinde bir dosya oluşturursa Kullanıcı B bu dosyayı silemez; yalnızca Kullanıcı A, root veya dizin sahibi silebilir.
+Çıktıdaki sondaki t harfi, sticky bitin aktif olduğunu gösterir. Kullanıcı A, /tmp içinde bir dosya oluşturursa Kullanıcı B bu dosyayı silemez; yalnızca Kullanıcı A, root veya dizin sahibi silebilir. 
