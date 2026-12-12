@@ -14,6 +14,7 @@ date         # Displays current date, time, and timezone
 sudo hostnamectl set-hostname <NewName> # Changing System Hostname
 ```
 
+
 # Aliases & Bash Customization
 Users have their own `.bashrc` file. To apply changes: `source ~/.bashrc`
 The command `alias` shows all active aliases.
