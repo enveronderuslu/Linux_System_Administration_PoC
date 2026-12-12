@@ -13,6 +13,8 @@ sudo ln -s /tmp/bfiles /bfiles
 ```
 ---
 
+
+
 - Set defaults for all new users such that passwords have a maximum validity of 90 days: 
 ```bash 
 sudo vim /etc/login.def #  icinde max days 90 yap`
